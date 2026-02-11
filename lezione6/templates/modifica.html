@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Operazioni CRUD sui dati</title>
+</head>
+
+<body>
+    <h1>Operazioni CRUD sui dati</h1>
+    <h2>Modifica Prodotto</h2>
+    {% if prodotto %}
+    <form method="POST">
+        <p>
+            <label>ID Prodotto:</label><br>
+            <input type="text" value="{{ prodotto.id }}" disabled>
+        </p>
+
+        <p>
+            <label>Nome:</label><br>
+            <input type="text" name="nome" value="{{ prodotto.nome }}" required>
+        </p>
+
+        <p>
+            <label>Prezzo (€): <br>
+                <input type="text" name="prezzo" value="{{ prodotto.prezzo }}" required>
+            </label>
+        </p>
+
+        <button type="submit">Aggiorna Dati</button>
+    </form>
+    {% else %}
+    <p>Errore: Prodotto non trovato!</p>
+    {% endif %}
+
+    <br>
+    <hr>
+    <a href="/">Torna alla lista</a>
+</body>
+
+</html>

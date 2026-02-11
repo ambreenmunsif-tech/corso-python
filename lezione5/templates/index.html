@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miosito.it</title>
+    <link rel="stylesheet" href="static/stile.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Miosito.it</h1>
+        </header>
+        <nav>
+            <a href="/">home</a>
+            <a href="/azienda">azienda</a>
+            <a href="/prodotti">prodotti</a>
+        </nav>
+        <main>
+            <h2>Homepage</h2>
+            <p>Benvenuti sul nostro sito</p>
+            <p>Numero {{numero}}</p>
+            <p>Nome {{nome}}</p>
+            <p>Prezzo: € {{ "%.2f" | format(prezzo) }}</p>
+            <p style="{{stile}}">Stile dinamico</p>
+        </main>
+        <footer>
+            Andrea Rizzieri <em>Corso Python 2026</em>
+        </footer>
+    </div>
+</body>
+</html>
+
+

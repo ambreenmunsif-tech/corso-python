@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Operazioni CRUD sui dati</title>
+</head>
+
+<body>
+    <h1>Operazioni CRUD sui dati</h1>
+    <h2>Lista Prodotti</h2>
+    <a href="/aggiungi">+ Aggiungi Nuovo</a>
+    <table border="1">
+        <tr>
+            <th>ID</th>
+            <th>Nome</th>
+            <th>Prezzo</th>
+            <th>Azioni</th>
+        </tr>
+        {% for p in prodotti %}
+        <tr>
+            <td>{{ p.id }}</td>
+            <td>{{ p.nome }}</td>
+            <td>€{{ p.prezzo }}</td>
+            <td>
+                <a href="/modifica/{{p.id}}">Modifica</a> |
+                <a href="/elimina/{{p.id}}" onclick="return confirm('Sicuro?')">Elimina</a>
+            </td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+
+</html>

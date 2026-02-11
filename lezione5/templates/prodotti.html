@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miosito.it</title>
+    <link rel="stylesheet" href="static/stile.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Miosito.it</h1>
+        </header>
+        <nav>
+            <a href="/">home</a>
+            <a href="/azienda">azienda</a>
+            <a href="/prodotti">prodotti</a>
+            <a href="/contatti">contatti</a>
+
+        </nav>
+        <main>
+            <h2>Prodotti</h2>
+            <p>Ecco i nostri prodotti</p>
+            <p>Elenco prodotti:</p>
+            <ul>
+                {% for p in elenco %}
+                <li>{{p}}</li>
+                {% endfor %}
+            </ul>
+
+
+            <h4>Dettagli dei prodotti</h4>
+            <table border="1">
+                <tr>
+                    <th>CODICE</th>
+                    <th>Nome</th>
+                    <th>Prezzo</th>
+                    <th>Foto</th>
+                    <th>Dettagli</th>
+                </tr>
+                {% for p in dettagli%}
+                <tr>
+                    <td> {{p.codice}} </td>
+                    <td> {{p.nome}} </td>
+                    <td> € {{p.prezzo}} </td>
+                    <td>
+                        <img src="/static/img/{{p.foto}}" alt="">
+                    </td>
+                    <td>
+                        <a href="/prodotti/{{p.codice}}">dettagli</a>
+                    </td>
+                </tr>
+                {% endfor %}
+            </table>
+        </main>
+        <footer>
+            Andrea Rizzieri <em>Corso Python 2026</em>
+        </footer>
+    </div>
+</body>
+
+</html>

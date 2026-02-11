@@ -1,0 +1,51 @@
+# Esercizio 1
+# Chiedi all'utente di inserire il proprio anno di nascita, quindi calcola la sua età:
+# - Se l'età è maggiore o uguale a 18, stampa "Accesso consentito".
+# - Altrimenti, stampa "Accesso negato: sei minorenne".
+
+from datetime import datetime
+anno = int(input("in che anno sei nato?"))
+oggi = datetime.now() 
+eta = oggi.year - anno
+print("i tuoi anni:",eta)
+if(eta >=18):
+    print("accesso consentito")
+else:
+    print("accesso negato: sei minorenne")
+
+# Esercizio 2
+# Chiedi all'utente di inserire un numero intero.
+# Usa un ciclo for e la funzione range() per stampare la tabellina di quel numero (da 1 a 10).
+# Esempio di output desiderato: 
+# 5 x 1 = 5
+# 5 x 2 = 10
+# ...
+# 5 x 10 = 50
+
+n = int(input("Digita un numero: "))
+for i in range(1,11):
+    print(f'{n} x {i} = {n * i}')
+
+# Esercizio 3
+# Chiedi all'utente quante volte vuole inserire un numero (es. "Quanti numeri vuoi sommare?").
+# Usa quel valore nel range() di un ciclo for.
+# All'interno del ciclo, chiedi ogni volta un numero e aggiungilo a una variabile totale.
+# Alla fine del ciclo, stampa la somma complessiva.
+n = int(input("quanto numeri voui sommare? "))
+totale = 0
+for i in range(n):
+    totale += int(input("Digita un numero: "))
+print("Somma dei numeri:",totale)
+
+# Esercizio 4
+# Scrivi una funzione chiamata calcola_area(base, altezza) che restituisce il prodotto dei due parametri (la funzione non stampa, restituisce soltanto il valore).
+# Nel programma principale, chiedi all'utente di inserire i valori della base e dell'altezza.
+# Richiama la funzione passando i valori ricevuti e stampa il risultato restituito.
+
+
+def calcola_area(base, altezza):
+    return base * altezza
+
+b = int(input("inserisci base: "))
+a = int(input("inserisci altezza: "))
+print("Area:",calcola_area(b, a))

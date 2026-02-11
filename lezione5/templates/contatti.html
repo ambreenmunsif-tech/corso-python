@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miosito.it</title>
+    <link rel="stylesheet" href="static/stile.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Miosito.it</h1>
+        </header>
+        <nav>
+            <a href="/">home</a>
+            <a href="/azienda">azienda</a>
+            <a href="/prodotti">prodotti</a>
+            <a href="/contatti">contatti</a>
+        </nav>
+        <main>
+            <h2>Contatti</h2>
+            <p>Contattaci</p>
+            <form action="/recupero" method="post">
+                <div>
+                    <input type="text" name="nome"> Nome
+                </div>
+                <div>
+                    <input type="text" name="cognome"> Cognome
+                </div>
+                <div>
+                    <input type="email" name="email"> E-mail
+                </div>
+                <div>
+                    <textarea name="testo"></textarea>
+                </div>
+                <input type="submit" value="invia">
+            </form>
+        </main>
+        <footer>
+            Andrea Rizzieri 2026
+        </footer>
+    </div>
+</body>
+
+</html>

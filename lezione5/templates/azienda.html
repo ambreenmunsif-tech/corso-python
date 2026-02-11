@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miosito.it</title>
+    <link rel="stylesheet" href="static/stile.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Miosito.it</h1>
+        </header>
+        <nav>
+            <a href="/">home</a>
+            <a href="/azienda">azienda</a>
+            <a href="/prodotti">prodotti</a>
+            <a href="/contatti">contatti</a>
+
+        </nav>
+        <main>
+            <h2>Azienda</h2>
+            <p>Questa è la nostra azienda</p>
+
+            <h3>Scelte</h3>
+            {% if numero < 10 %} <p>numero minore di 10</p>
+                {% elif numero > 10 %}
+                <p>numero maggiore di 10</p>
+                {% else %}
+                <p>numero uguale a 10</p>
+                {% endif %}
+
+                <h3>Cicli</h3>
+                <ul>
+                    {% for n in range(1,11) %}
+                    <li>ciao {{n}}</li>
+                    {% endfor %}
+                </ul>
+
+
+                <p>Elenco colori:</p>
+                <ol>
+                    {% for c in colori %}
+                    <li>{{c}}</li>
+                    {% endfor %}
+                </ol>
+
+        </main>
+        <footer>
+            Andrea Rizzieri <em>Corso Python 2026</em>
+        </footer>
+    </div>
+</body>
+
+</html>
+
+</main>
